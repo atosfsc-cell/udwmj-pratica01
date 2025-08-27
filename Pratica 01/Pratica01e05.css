@@ -1,0 +1,32 @@
+.Titulo {
+    color: yellow;
+    font-size: large;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+.Paragrafo2 {
+    color: aqua;
+    font-size: medium;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Paragrafo3 {
+    color: blueviolet;
+    font-size: medium;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.Paragrafo1 {
+    color: pink;
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.Paragrafo1,
+.Paragrafo2,
+.Paragrafo3 {
+    display: inline-block;   /* Permite que fiquem lado a lado */
+    margin: 0 15px;          /* Espaçamento horizontal entre eles */
+    font-size: 18px;
+}
+.paragrafos-centralizados {
+    text-align: center;
+}
